@@ -1,0 +1,62 @@
+[IO] Elapsed time: 2.982 ms
+Image dimensions WxH are 50 x 32
+[Compute] Elapsed time: 269.839 ms
+Solution iterations: 940
+Solution is correct
+[IO] Elapsed time: 3.545 ms
+Image dimensions WxH are 768 x 768
+[Compute] Elapsed time: 1040.516 ms
+Solution iterations: 3963
+Solution is correct
+[IO] Elapsed time: 3.206 ms
+Image dimensions WxH are 1000 x 750
+[Compute] Elapsed time: 1047.706 ms
+Solution iterations: 3963
+Solution is correct
+[IO] Elapsed time: 9.416 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 1159.075 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 1
+[IO] Elapsed time: 13.508 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 5336.059 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 2
+[IO] Elapsed time: 10.655 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 2969.224 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 4
+[IO] Elapsed time: 6.425 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 1610.445 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 8
+[IO] Elapsed time: 9.179 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 916.325 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 12
+[IO] Elapsed time: 13.084 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 927.020 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 16
+[IO] Elapsed time: 10.302 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 1080.527 ms
+Solution iterations: 3963
+Solution is correct
+Max threads: 20
+[IO] Elapsed time: 10.855 ms
+Image dimensions WxH are 2048 x 1024
+[Compute] Elapsed time: 1180.450 ms
+Solution iterations: 3963
+Solution is correct
