@@ -1,0 +1,80 @@
+2[IO] Elapsed time: 0.358 ms
+The input length is 16
+[GPU] Elapsed time: 326.616 ms
+[Copy] Elapsed time: 0.024 ms
+[Compute] Elapsed time: 0.051 ms
+[Copy] Elapsed time: 0.017 ms
+[GPU] Elapsed time: 0.047 ms
+Solution is correct
+2[IO] Elapsed time: 0.344 ms
+The input length is 64
+[GPU] Elapsed time: 138.366 ms
+[Copy] Elapsed time: 0.025 ms
+[Compute] Elapsed time: 0.065 ms
+[Copy] Elapsed time: 0.018 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+2[IO] Elapsed time: 0.454 ms
+The input length is 93
+[GPU] Elapsed time: 136.581 ms
+[Copy] Elapsed time: 0.025 ms
+[Compute] Elapsed time: 0.048 ms
+[Copy] Elapsed time: 0.012 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+2[IO] Elapsed time: 1.281 ms
+The input length is 112
+[GPU] Elapsed time: 143.435 ms
+[Copy] Elapsed time: 0.024 ms
+[Compute] Elapsed time: 0.049 ms
+[Copy] Elapsed time: 0.012 ms
+[GPU] Elapsed time: 0.047 ms
+Solution is correct
+2[IO] Elapsed time: 4.444 ms
+The input length is 1120
+[GPU] Elapsed time: 135.673 ms
+[Copy] Elapsed time: 0.026 ms
+[Compute] Elapsed time: 0.270 ms
+[Copy] Elapsed time: 0.013 ms
+[GPU] Elapsed time: 0.047 ms
+Solution is correct
+2[IO] Elapsed time: 4.822 ms
+The input length is 1233
+[GPU] Elapsed time: 135.225 ms
+[Copy] Elapsed time: 0.152 ms
+[Compute] Elapsed time: 0.053 ms
+[Copy] Elapsed time: 0.013 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+2[IO] Elapsed time: 3.877 ms
+The input length is 1033
+[GPU] Elapsed time: 132.111 ms
+[Copy] Elapsed time: 0.028 ms
+[Compute] Elapsed time: 0.054 ms
+[Copy] Elapsed time: 0.012 ms
+[GPU] Elapsed time: 0.045 ms
+Solution is correct
+2[IO] Elapsed time: 15.384 ms
+The input length is 4098
+[GPU] Elapsed time: 135.676 ms
+[Copy] Elapsed time: 0.028 ms
+[Compute] Elapsed time: 0.050 ms
+[Copy] Elapsed time: 0.015 ms
+[GPU] Elapsed time: 0.045 ms
+Solution is correct
+2[IO] Elapsed time: 15.053 ms
+The input length is 4018
+[GPU] Elapsed time: 133.549 ms
+[Copy] Elapsed time: 0.029 ms
+[Compute] Elapsed time: 0.056 ms
+[Copy] Elapsed time: 0.014 ms
+[GPU] Elapsed time: 0.048 ms
+Solution is correct
+2[IO] Elapsed time: 36.859 ms
+The input length is 9921
+[GPU] Elapsed time: 136.218 ms
+[Copy] Elapsed time: 0.068 ms
+[Compute] Elapsed time: 0.074 ms
+[Copy] Elapsed time: 0.024 ms
+[GPU] Elapsed time: 0.060 ms
+Solution is correct
