@@ -1,0 +1,100 @@
+[IO] Elapsed time: 6.212 ms
+The dimensions of A are 16 x 16
+The dimensions of B are 16 x 16
+The dimensions of C are 16 x 16
+[GPU] Elapsed time: 359.707 ms
+[Copy] Elapsed time: 0.029 ms
+[Compute] Elapsed time: 0.058 ms
+[Copy] Elapsed time: 0.012 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+[IO] Elapsed time: 4.414 ms
+The dimensions of A are 64 x 64
+The dimensions of B are 64 x 64
+The dimensions of C are 64 x 64
+[GPU] Elapsed time: 139.801 ms
+[Copy] Elapsed time: 0.040 ms
+[Compute] Elapsed time: 0.052 ms
+[Copy] Elapsed time: 0.014 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+[IO] Elapsed time: 5.546 ms
+The dimensions of A are 64 x 128
+The dimensions of B are 128 x 64
+The dimensions of C are 64 x 64
+[GPU] Elapsed time: 135.485 ms
+[Copy] Elapsed time: 0.042 ms
+[Compute] Elapsed time: 0.059 ms
+[Copy] Elapsed time: 0.015 ms
+[GPU] Elapsed time: 0.046 ms
+Solution is correct
+[IO] Elapsed time: 3.565 ms
+The dimensions of A are 112 x 48
+The dimensions of B are 48 x 16
+The dimensions of C are 112 x 16
+[GPU] Elapsed time: 133.939 ms
+[Copy] Elapsed time: 0.033 ms
+[Compute] Elapsed time: 0.061 ms
+[Copy] Elapsed time: 0.013 ms
+[GPU] Elapsed time: 0.052 ms
+Solution is correct
+[IO] Elapsed time: 7.011 ms
+The dimensions of A are 84 x 84
+The dimensions of B are 84 x 84
+The dimensions of C are 84 x 84
+[GPU] Elapsed time: 135.491 ms
+[Copy] Elapsed time: 0.042 ms
+[Compute] Elapsed time: 0.072 ms
+[Copy] Elapsed time: 0.017 ms
+[GPU] Elapsed time: 0.057 ms
+Solution is correct
+[IO] Elapsed time: 4.996 ms
+The dimensions of A are 80 x 99
+The dimensions of B are 99 x 128
+The dimensions of C are 80 x 128
+[GPU] Elapsed time: 130.426 ms
+[Copy] Elapsed time: 0.049 ms
+[Compute] Elapsed time: 0.069 ms
+[Copy] Elapsed time: 0.018 ms
+[GPU] Elapsed time: 0.048 ms
+Solution is correct
+[IO] Elapsed time: 3.465 ms
+The dimensions of A are 67 x 53
+The dimensions of B are 53 x 64
+The dimensions of C are 67 x 64
+[GPU] Elapsed time: 133.095 ms
+[Copy] Elapsed time: 0.035 ms
+[Compute] Elapsed time: 0.057 ms
+[Copy] Elapsed time: 0.018 ms
+[GPU] Elapsed time: 0.044 ms
+Solution is correct
+[IO] Elapsed time: 5.500 ms
+The dimensions of A are 29 x 117
+The dimensions of B are 117 x 85
+The dimensions of C are 29 x 85
+[GPU] Elapsed time: 134.219 ms
+[Copy] Elapsed time: 0.039 ms
+[Compute] Elapsed time: 0.057 ms
+[Copy] Elapsed time: 0.013 ms
+[GPU] Elapsed time: 0.047 ms
+Solution is correct
+[IO] Elapsed time: 4.012 ms
+The dimensions of A are 191 x 19
+The dimensions of B are 19 x 241
+The dimensions of C are 191 x 241
+[GPU] Elapsed time: 132.415 ms
+[Copy] Elapsed time: 0.060 ms
+[Compute] Elapsed time: 0.061 ms
+[Copy] Elapsed time: 0.090 ms
+[GPU] Elapsed time: 0.048 ms
+Solution is correct
+[IO] Elapsed time: 187.727 ms
+The dimensions of A are 999 x 999
+The dimensions of B are 999 x 999
+The dimensions of C are 999 x 999
+[GPU] Elapsed time: 136.897 ms
+[Copy] Elapsed time: 1.264 ms
+[Compute] Elapsed time: 1.777 ms
+[Copy] Elapsed time: 0.444 ms
+[GPU] Elapsed time: 0.267 ms
+Solution is correct
