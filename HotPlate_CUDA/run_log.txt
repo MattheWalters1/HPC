@@ -1,0 +1,36 @@
+[IO] Elapsed time: 0.383 ms
+Image dimensions WxH are 50 x 32
+[GPU] Elapsed time: 205.920 ms
+[Copy] Elapsed time: 0.026 ms
+[Compute] Elapsed time: 0.003 ms
+[Copy] Elapsed time: 0.012 ms
+Solution iterations: 0
+[GPU] Elapsed time: 0.042 ms
+Solution is NOT correct
+[IO] Elapsed time: 1.114 ms
+Image dimensions WxH are 768 x 768
+[GPU] Elapsed time: 118.991 ms
+[Copy] Elapsed time: 0.576 ms
+[Compute] Elapsed time: 0.004 ms
+[Copy] Elapsed time: 0.944 ms
+Solution iterations: 0
+[GPU] Elapsed time: 0.156 ms
+Solution is NOT correct
+[IO] Elapsed time: 1.523 ms
+Image dimensions WxH are 1000 x 750
+[GPU] Elapsed time: 116.752 ms
+[Copy] Elapsed time: 0.720 ms
+[Compute] Elapsed time: 0.008 ms
+[Copy] Elapsed time: 1.229 ms
+Solution iterations: 0
+[GPU] Elapsed time: 0.158 ms
+Solution is NOT correct
+[IO] Elapsed time: 4.127 ms
+Image dimensions WxH are 2048 x 1024
+[GPU] Elapsed time: 124.288 ms
+[Copy] Elapsed time: 1.893 ms
+[Compute] Elapsed time: 0.004 ms
+[Copy] Elapsed time: 3.249 ms
+Solution iterations: 0
+[GPU] Elapsed time: 0.256 ms
+Solution is NOT correct
